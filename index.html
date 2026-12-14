@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANTI-SCAM | Цифрлық қауіпсіздік</title>
+<meta name="description" content="Интернет-алаяқтықты тану, сілтемені тексеру және білімді сынау құралдары.">
+<meta property="og:title" content="ANTI-SCAM | Цифрлық қауіпсіздік">
+<meta property="og:description" content="Интернет-алаяқтықты тану, сілтемені тексеру және білімді сынау құралдары.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🛡️%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;700;800&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f1f2ff;--panel:#fff;--text:#15123a;--muted:#514e75;--line:#dcdcf5;--blue:#3d2fe0;--hero:#3424d6;--sun:#ffd43b;--field:#f7f7ff}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#110e2b;--panel:#1c1844;--text:#f4f3ff;--muted:#bebbe6;--line:#34306b;--blue:#a9a0ff;--field:#141036}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Onest,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+h1,h2,h3,.brand,.stat b{font-family:Unbounded,Onest,Arial,sans-serif}
+h1{font-size:clamp(29px,4.6vw,52px);line-height:1.15;margin:12px 0 20px}h2{font-size:clamp(23px,3.4vw,34px);line-height:1.25;margin:0 0 14px}h3{font-size:17px;line-height:1.35;margin:10px 0}p{color:var(--muted);margin:0 0 16px}
+header{position:sticky;top:0;z-index:5;background:var(--hero);color:#fff}
+nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;gap:10px;align-items:center;font-weight:800;font-size:17px}
+.links{display:flex;gap:16px;flex-wrap:wrap;font-size:13px}.links a:hover{color:var(--sun)}
+.hero{padding:70px 0 90px;background:var(--hero);color:#fff;clip-path:polygon(0 0,100% 0,100% 93%,0 100%)}
+.hero p{color:#dedbff}.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:45px;align-items:center}.lead{font-size:18px}
+.eyebrow{font-size:13px;font-weight:700;color:var(--blue)}.hero .eyebrow{color:var(--sun)}
+.btn{display:inline-block;background:var(--sun);color:#1b1450;border:0;cursor:pointer;font:inherit;font-weight:800;padding:13px 22px;border-radius:40px;margin:12px 8px 0 0;transition:transform .15s}.btn:hover{transform:translateY(-2px)}
+.btn.secondary{background:transparent;color:#fff;border:2px solid #fff}
+.hero-art{background:#fff;color:#15123a;border:9px solid #15123a;border-radius:38px;padding:22px 16px;transform:rotate(3deg);box-shadow:18px 22px 0 #00000040;max-width:330px;width:100%;margin:auto}
+.sms{background:#ececf7;border-radius:18px 18px 18px 4px;padding:14px;margin:10px 0}.sms mark{background:var(--sun);border-radius:4px;padding:0 3px}
+.flag{background:#e5233d;color:#fff;border-radius:12px;padding:10px 14px;font-weight:800;transform:rotate(-4deg) translateX(-28px);width:max-content}
+section{padding:70px 0;scroll-margin-top:70px}.section-head{max-width:700px;margin-bottom:28px}
+.cards,.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.stats{margin-bottom:14px}
+.card,.formbox{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 12px 30px #2a1f9e14}
+#types .card{transition:transform .2s}#types .card:hover{transform:translateY(-6px) rotate(-1deg);border-color:var(--blue)}
+.ico{font-size:34px}.stat{background:var(--hero);color:#fff;border:0}.stat b{display:block;font-size:38px;color:var(--sun)}.stat p{color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}.narrow{max-width:760px}
+.tip{padding:15px 0;border-bottom:1px solid var(--line);color:var(--muted)}.tip b{color:var(--text)}
+#check{background:var(--sun);color:#1b1450}#check p,#check .eyebrow{color:#1b1450}#check .formbox p,#check .formbox .src{color:var(--muted)}#check .formbox{color:var(--text)}#check .btn{background:#3424d6;color:#fff}
+label{display:block;font-size:14px;margin-bottom:6px}input{width:100%;background:var(--field);border:2px solid var(--line);color:var(--text);border-radius:14px;padding:14px;font:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ff7a00;outline-offset:2px}
+#result{margin-top:16px}#result:empty{display:none}#result ul{padding-left:20px;color:var(--muted)}#result p{overflow-wrap:anywhere}#result b.big{display:block;font-size:21px}
+.ok{border-left:5px solid #18a86b;padding-left:12px}.warn{border-left:5px solid #f59e0b;padding-left:12px}.bad{border-left:5px solid #e5233d;padding-left:12px}
+.meter{height:16px;background:var(--field);border:1px solid var(--line);border-radius:9px;overflow:hidden;margin:10px 0}.meter i{display:block;height:100%}.ok .meter i{background:#18a86b}.warn .meter i{background:#f59e0b}.bad .meter i{background:#e5233d}
+.opt{display:block;width:100%;text-align:left;margin-top:10px;padding:14px;border-radius:14px;border:2px solid var(--line);background:var(--field);color:var(--text);font:inherit;cursor:pointer}.opt.right{border-color:#18a86b;background:#18a86b33}.opt.wrong{border-color:#e5233d;background:#e5233d33}.opt:disabled{cursor:default;opacity:.9}.btn:focus-visible,.opt:focus-visible{outline:3px solid #ff7a00;outline-offset:3px}
+.pill{display:inline-block;border:1px solid currentColor;border-radius:30px;padding:4px 11px;font-size:12px}.src,.notice{font-size:13px}.src a{text-decoration:underline}
+.frame{width:100%;height:820px;border:0;border-radius:18px;background:#fff}footer{padding:30px 0;background:#15123a;color:#cfcdf5;font-size:13px}
+.menu{display:none;background:transparent;border:1px solid #ffffff80;color:#fff;border-radius:10px;font-size:20px;padding:5px 12px}
+@media(max-width:1050px){.menu{display:block}.links{display:none;width:100%;flex-direction:column;padding-bottom:16px}.links.open{display:flex}nav{flex-wrap:wrap}}
+@media(max-width:800px){.hero-grid,.two,.stats{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.flag{transform:rotate(-4deg)}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* AntiScam интерактивті тәуекел калькуляторы */
+.checker-section{background:linear-gradient(180deg,#08192c,#0b2037)}
+.checker{background:linear-gradient(145deg,#102945,#0b1d32);border:1px solid #2b5275;border-radius:22px;padding:clamp(18px,3vw,30px);box-shadow:0 18px 50px #0003}
+.checker-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:start}
+.checker-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.checker-fields label{margin:0;background:#0a1b30;border:1px solid #294967;border-radius:12px;padding:13px}
+.checker-fields label span{display:block;font-weight:700;margin-bottom:7px}
+.checker-fields select,.checker-fields input{margin-top:5px}
+.checker-result{background:#071629;border:1px solid #315778;border-radius:16px;padding:20px;min-height:100%}
+.score-ring{width:138px;height:138px;border-radius:50%;display:grid;place-items:center;margin:12px auto 18px;background:conic-gradient(var(--blue) 0deg,#193a58 0deg);position:relative}
+.score-ring:before{content:"";position:absolute;inset:9px;background:#071629;border-radius:50%}
+.score-ring strong{position:relative;font-size:34px;color:#fff}
+.risk-label{text-align:center;font-size:19px;font-weight:900;color:#8bdcff}
+.result-copy{font-size:14px;margin-top:12px}
+.checker-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.checker-btn{border:0;cursor:pointer;background:var(--blue);color:#041426;font-weight:900;padding:12px 18px;border-radius:10px}
+.checker-btn.ghost{background:transparent;border:1px solid #4a7398;color:white}
+.checker-warning{font-size:12px;color:#a9bfd5;margin-top:15px;border-top:1px solid #24415f;padding-top:12px}
+.checker-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.checker-stat{background:#0a1b30;border:1px solid #294967;padding:12px;border-radius:12px;text-align:center}
+.checker-stat b{display:block;font-size:23px;color:#8bdcff}
+.checker-stat span{font-size:12px;color:#a9bfd5}
+@media(max-width:800px){.checker-grid{grid-template-columns:1fr}}
+@media(max-width:520px){.checker-fields{grid-template-columns:1fr}.checker-stats{grid-template-columns:1fr 1fr 1fr}.checker-stat{padding:9px 4px}.checker-stat b{font-size:19px}}
+
+/* Калькулятордың негізгі ANTI-SCAM дизайнымен бірізді стилі */
+.checker-section{background:var(--bg);color:var(--text)}
+.checker-section .section-head p{color:var(--muted)}
+.checker-section .checker{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3vw,30px);box-shadow:0 12px 30px #2a1f9e14}
+.checker-section .checker h3{color:var(--text)}
+.checker-section .checker p{color:var(--muted)}
+.checker-section .checker-fields label{background:var(--field);border:1px solid var(--line);color:var(--text);border-radius:14px}
+.checker-section .checker-fields select{width:100%;background:var(--panel);border:2px solid var(--line);color:var(--text);border-radius:12px;padding:11px;font:inherit}
+.checker-section .checker-result{background:var(--hero);border:0;border-radius:18px;color:#fff;padding:20px}
+.checker-section .checker-result .eyebrow{color:var(--sun)}
+.checker-section .score-ring{background:conic-gradient(var(--sun) 0deg,#ffffff35 0deg)}
+.checker-section .score-ring:before{background:var(--hero)}
+.checker-section .score-ring strong{color:#fff}
+.checker-section .risk-label{color:var(--sun)}
+.checker-section .checker-result p{color:#e5e2ff}
+.checker-section .checker-stats{gap:9px}
+.checker-section .checker-stat{background:#ffffff16;border:1px solid #ffffff35;color:#fff}
+.checker-section .checker-stat b{color:var(--sun)}
+.checker-section .checker-stat span{color:#e5e2ff}
+.checker-section .checker-warning{color:#e5e2ff;border-top-color:#ffffff40}
+.checker-section .checker-btn{background:var(--sun);color:#1b1450;border-radius:40px;padding:13px 20px}
+.checker-section .checker-btn.ghost{background:transparent;border:2px solid var(--blue);color:var(--blue)}
+.checker-section .checker-btn:focus-visible{outline:3px solid #ff7a00;outline-offset:3px}
+@media(prefers-color-scheme:dark){.checker-section{background:var(--bg)}.checker-section .checker{background:var(--panel);border-color:var(--line)}.checker-section .checker-fields label{background:var(--field);border-color:var(--line)}.checker-section .checker-fields select{background:var(--panel);border-color:var(--line);color:var(--text)}}
+
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home"><span>🛡️</span> ANTI-SCAM</a>
+<button class="menu" type="button" aria-label="Мәзірді ашу" aria-controls="site-links" aria-expanded="false">☰</button>
+<div class="links" id="site-links"><a href="#about">Жоба</a><a href="#types">Түрлері</a><a href="#tips">Кеңестер</a><a href="#check">Сілтемені тексеру</a><a href="#checker">Тәуекел калькуляторы</a><a href="#quiz">Тест</a><a href="#examples">Мысалдар</a><a href="#help">Көмек</a><a href="#qr">QR-код</a></div>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">ЦИФРЛЫҚ ҚАУІПСІЗДІК ПЛАТФОРМАСЫ</div><h1>Алаяқтықтан қорғану — өз қолыңда!</h1>
+<p class="lead">Интернеттегі қауіптерді танып, жеке деректеріңді қорға. Күмәнді сайттар мен хабарламалар туралы хабарлап, цифрлық қауіпсіздікке үлес қос.</p>
+<a class="btn" href="#qr">QR-код арқылы өтінім беру</a><a class="btn secondary" href="#check">Сілтемені тексеру</a>
+<p style="margin-top:24px"><span class="pill">Ақпараттандыру · Қорғаныс · Қауіпсіздік</span></p></div>
+<div class="hero-art"><small>Белгісіз нөмір</small><div class="sms">Картаңыз <mark>бұғатталды!</mark> <mark>5 минут ішінде</mark> сілтемеге өтіңіз: <mark>kaspi-bonus.xyz</mark></div><div class="flag">🚩 Бұл алаяқтық!</div></div>
+</div></section>
+<section id="about"><div class="wrap two"><div><div class="eyebrow">БІЗ ТУРАЛЫ</div><h2>ANTI-SCAM жобасы</h2><p>ANTI-SCAM — пайдаланушыларға интернет-алаяқтық түрлері туралы ақпарат беруге, күмәнді жағдайларды хабарлауға және цифрлық қауіпсіздік мәдениетін қалыптастыруға арналған ақпараттық жоба.</p><p>Біздің мақсатымыз — адамдардың интернеттегі қауіпсіздігін арттыру және алаяқтық әрекеттердің алдын алуға көмектесу.</p></div>
+<div class="card"><div class="ico">🛡️</div><h3>Біздің ұстанымымыз</h3><p>Ақпараттанған пайдаланушы күмәнді әрекеттерді ертерек байқап, жеке деректерін қорғауға саналы шешім қабылдай алады.</p></div></div></section>
+<section class="alt" id="why"><div class="wrap"><div class="section-head"><div class="eyebrow">ӨЗЕКТІЛІГІ</div><h2>Неге бұл маңызды?</h2><p>Қазақстандағы интернет-алаяқтық, 2026 жылғы қаңтар–шілде:</p></div>
+<div class="stats"><div class="card stat"><b>13,1 мың</b><p>тіркелген интернет-алаяқтық жағдайы</p></div><div class="card stat"><b>57%</b><p>барлық алаяқтық ішіндегі үлесі</p></div><div class="card stat"><b>19,5%</b><p>барлық тіркелген қылмыс ішіндегі үлесі</p></div></div>
+<p class="src">Дереккөз: <a href="https://24.kz/ru/news/economyc/787066-pochti-kazhdoe-chetvertoe-prestuplenie-v-kazakhstane-svyazano-s-internet-moshennichestvom-nazvany-tsifry" target="_blank" rel="noopener">24.kz (Finprom.kz деректері), 21.08.2026</a></p>
+<div class="two" style="margin-top:25px"><div class="card"><h3>Жобаның мақсаты</h3><p>Пайдаланушыларға интернет-алаяқтықты танып, одан қорғануға және күмәнді жағдай туралы хабарлауға көмектесетін веб-сайт (MVP) жасау.</p></div>
+<div class="card"><h3>Міндеттері мен аудиториясы</h3><p>Алаяқтық түрлерін түсіндіру, сілтеме тексеру және білімді сынау құралдарын беру, Google Forms арқылы өтінім жинау. Аудитория: студенттер, оқушылар және ата-аналар.</p></div></div></div></section>
+<section id="types"><div class="wrap"><div class="section-head"><div class="eyebrow">ҚАУІПТІ ТАНЫҢЫЗ</div><h2>Алаяқтықтың негізгі түрлері</h2><p>Төмендегі белгілерге назар аударып, күмәнді ұсыныстарды тексеріңіз.</p></div>
+<div class="cards">
+<div class="card"><div class="ico">🎣</div><h3>Фишинг</h3><p>Жалған сілтемелер мен сайттар арқылы құпия ақпаратты алуға тырысу.</p></div>
+<div class="card"><div class="ico">🛒</div><h3>Жалған дүкендер</h3><p>Тауар ұсынғанымен, төлемнен кейін тапсырысты орындамайтын жалған парақшалар.</p></div>
+<div class="card"><div class="ico">📞</div><h3>Телефон алаяқтығы</h3><p>Қоңырау шалып, өзін банк немесе мекеме қызметкері ретінде таныстыру.</p></div>
+<div class="card"><div class="ico">📈</div><h3>Жалған инвестиция</h3><p>Қысқа уақытта жоғары табысқа кепілдік береміз деген күмәнді ұсыныстар.</p></div>
+<div class="card"><div class="ico">✉️</div><h3>Жалған хабарламалар</h3><p>Белгісіз жіберушіден келген шұғыл әрекетке шақыратын хабарламалар.</p></div>
+<div class="card"><div class="ico">👤</div><h3>Жалған аккаунттар</h3><p>Таныс адамның немесе ұйымның атынан ашылған жалған профильдер.</p></div>
+<div class="card"><div class="ico">💳</div><h3>Дропперлік</h3><p>Ақы үшін банк картаңызды не шотыңызды басқаға беруді сұрау. Келіспеңіз: заң алдында жауапқа тартылуыңыз мүмкін.</p></div>
+<div class="card"><div class="ico">🔐</div><h3>Аккаунтты ұрлау</h3><p>WhatsApp не Telegram кодын сұрап, аккаунтқа кіру, кейін таныстарыңыздан ақша сұрау.</p></div>
+<div class="card"><div class="ico">🎭</div><h3>Дипфейк және жасанды дауыс</h3><p>Таныс адамның дауысы не бейнесі қолдан жасалуы мүмкін. Ақша аудармай тұрып, өзіне бұрынғы нөмірі арқылы хабарласыңыз.</p></div>
+</div></div></section>
+<section class="alt" id="tips"><div class="wrap two"><div><div class="eyebrow">ӨЗІҢІЗДІ ҚОРҒАҢЫЗ</div><h2>Қауіпсіздік кеңестері</h2><p>Күнделікті қарапайым ережелер интернеттегі тәуекелді азайтуға көмектеседі.</p></div>
+<div><div class="tip"><b>01. Сілтемені тексеріңіз.</b><br>Белгісіз немесе күмәнді сілтемелерді ашпаңыз.</div><div class="tip"><b>02. Құпиясөзді жарияламаңыз.</b><br>Құпиясөз бен растау кодтарын ешкімге бермеңіз.</div><div class="tip"><b>03. Деректерді қорғаңыз.</b><br>Банк картасының деректерін бейтаныс адамдарға жібермеңіз.</div><div class="tip"><b>04. Ақпаратты тексеріңіз.</b><br>Ұйымның ресми сайты мен байланыс арнасын өзіңіз тауып тексеріңіз.</div><div class="tip"><b>05. Асығыс шешім қабылдамаңыз.</b><br>Қысым жасайтын немесе шұғыл төлем сұрайтын ұсыныстарға сақ болыңыз.</div></div></div></section>
+<section id="check"><div class="wrap narrow"><div class="eyebrow">ҚҰРАЛ</div><h2>Сілтемені тексеру</h2><p>Күмәнді сілтемені қойыңыз. Құрал оның мекенжайындағы қауіп белгілерін іздейді. Сайт ашылмайды, сілтеме ешқайда жіберілмейді.</p>
+<div class="formbox"><label for="link">Сілтемені осында қойыңыз</label><input id="link" placeholder="мысалы: http://kaspi-bonus.xyz/login" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="btn" id="checkBtn" type="button">Тексеру</button><div id="result" aria-live="polite"></div><noscript><p>Тексергіш істеуі үшін файлды браузерде (Chrome, Safari) ашыңыз.</p></noscript></div></div></section>
+<section class="checker-section" id="checker">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">ИНТЕРАКТИВТІ ҚҰРАЛ</div>
+      <h2>Алаяқтықты тексеру калькуляторы</h2>
+      <p>Күмәнді хабарлама, қоңырау, сайт немесе ұсыныстың белгілерін таңдаңыз. Жүйе тәуекел деңгейін есептеп, не істеу керегін ұсынады.</p>
+    </div>
+    <div class="checker">
+      <div class="checker-grid">
+        <div>
+          <h3>Күмәнді жағдайдың белгілері</h3>
+          <p style="font-size:14px">Әр сұраққа жағдайға сәйкес жауап беріңіз.</p>
+          <div class="checker-fields">
+            <label><span>1. Ақша немесе алдын ала төлем сұрады ма?</span>
+              <select id="sc-pay"><option value="0">Жоқ / сұрамады</option><option value="20">Иә</option><option value="10">Белгісіз</option></select>
+            </label>
+            <label><span>2. Құпиясөз, карта дерегі немесе SMS-код сұрады ма?</span>
+              <select id="sc-secret"><option value="0">Жоқ</option><option value="30">Иә</option><option value="15">Белгісіз</option></select>
+            </label>
+            <label><span>3. Белгісіз немесе күмәнді сілтеме жіберілді ме?</span>
+              <select id="sc-link"><option value="0">Жоқ</option><option value="15">Иә</option><option value="7">Белгісіз</option></select>
+            </label>
+            <label><span>4. Сізді асықтырып, қорқытып немесе қысым жасады ма?</span>
+              <select id="sc-pressure"><option value="0">Жоқ</option><option value="15">Иә</option><option value="7">Белгісіз</option></select>
+            </label>
+            <label><span>5. Нарықтан тым жоғары табыс немесе тым арзан баға уәде етті ме?</span>
+              <select id="sc-promise"><option value="0">Жоқ</option><option value="10">Иә</option><option value="5">Белгісіз</option></select>
+            </label>
+            <label><span>6. Ұйымның ресми деректерін тексеру мүмкін емес пе?</span>
+              <select id="sc-identity"><option value="0">Жоқ, тексеруге болады</option><option value="10">Иә</option><option value="5">Белгісіз</option></select>
+            </label>
+            <label><span>7. Төлемді жеке картаға/бейтаныс шотқа аударуды сұрады ма?</span>
+              <select id="sc-transfer"><option value="0">Жоқ</option><option value="15">Иә</option><option value="7">Белгісіз</option></select>
+            </label>
+            <label><span>Оқиғаның түрі</span>
+              <select id="sc-kind"><option>Белгісіз</option><option>Фишинг</option><option>Телефон алаяқтығы</option><option>Жалған интернет-дүкен</option><option>Жалған инвестиция</option><option>Жалған жұмыс ұсынысы</option><option>Басқа</option></select>
+            </label>
+          </div>
+          <div class="checker-actions">
+            <button class="checker-btn" type="button" id="sc-calc">Тәуекелді есептеу</button>
+            <button class="checker-btn ghost" type="button" id="sc-reset">Тазарту</button>
+          </div>
+        </div>
+        <div class="checker-result" aria-live="polite">
+          <div class="eyebrow" style="text-align:center">ТЕКСЕРУ НӘТИЖЕСІ</div>
+          <div class="score-ring" id="sc-ring"><strong id="sc-score">—</strong></div>
+          <div class="risk-label" id="sc-level">Әзірге есептелмеді</div>
+          <p class="result-copy" id="sc-explain">Сол жақтағы сұрақтарға жауап беріп, «Тәуекелді есептеу» батырмасын басыңыз.</p>
+          <div class="checker-stats">
+            <div class="checker-stat"><b id="sc-total">0</b><span>Тексерілген жағдай</span></div>
+            <div class="checker-stat"><b id="sc-high">0</b><span>Жоғары тәуекел</span></div>
+            <div class="checker-stat"><b id="sc-medium">0</b><span>Орташа тәуекел</span></div>
+          </div>
+          <p class="checker-warning">Маңызды: бұл — оқу мақсатындағы белгілерге негізделген алдын ала бағалау құралы. Ол сайттың шынайылығын немесе адамның кінәсін толық дәлелдей алмайды. Нәтиже 100% диагноз емес. Күмән болса, ақша аудармаңыз және ұйымға тек ресми арнасы арқылы хабарласыңыз.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="quiz"><div class="wrap narrow"><div class="eyebrow">БІЛІМІҢІЗДІ ТЕКСЕРІҢІЗ</div><h2>Қысқа тест: 5 сұрақ</h2><div class="formbox"><div id="quizBox" aria-live="polite"></div></div></div></section>
+<section id="examples"><div class="wrap">
+<div class="section-head"><div class="eyebrow">ӨЗІҢІЗДІ СЫНАП КӨРІҢІЗ</div><h2>Күмәнді жағдай: сіз не істер едіңіз?</h2>
+<p>Төмендегі оқиғалар — оқу мақсатында арнайы құрастырылған ойдан шығарылған мысалдар. Әрқайсысынан алаяқтықтың белгілерін табуға тырысыңыз.</p></div>
+<div class="cards">
+<div class="card"><div class="ico">🛒</div><span class="pill">1-мысал · Жалған интернет-дүкен</span><h3>«90% жеңілдік! Соңғы мүмкіндік!»</h3>
+<p>Әлеуметтік желіден танымал телефонның бағасы әдеттегіден бірнеше есе арзан дүкенді көрдіңіз. Сатушы төлемді алдын ала жасауды талап етеді, ал парақшада дүкен мекенжайы, ресми байланыс деректері және тауарды қайтару шарты жоқ.</p>
+<div class="tip"><b>Күмәнді белгілері:</b><br>• Нарық бағасынан тым төмен баға;<br>• Тек алдын ала төлем талап ету;<br>• Дүкен туралы нақты ақпараттың болмауы;<br>• Сатып алуға асықтыру.</div>
+<p><b>Дұрыс әрекет:</b> төлем жасамаңыз, дүкен туралы ақпаратты тәуелсіз дереккөздерден тексеріңіз және күмән сейілмесе, сатып алудан бас тартыңыз.</p></div>
+<div class="card"><div class="ico">📩</div><span class="pill">2-мысал · Күмәнді SMS</span><h3>«Банк картаңыз бұғатталды!»</h3>
+<p>Белгісіз нөмірден: «Құрметті клиент! Картаңыз бұғатталды. Оны қайта іске қосу үшін сілтемеге өтіп, деректеріңізді растаңыз. Сізге 5 минут уақыт берілді!» деген хабарлама келді.</p>
+<div class="tip"><b>Күмәнді белгілері:</b><br>• Қорқыту және асықтыру;<br>• Белгісіз сілтеме;<br>• Банк картасының деректерін сұрау;<br>• Жіберушінің кім екені белгісіз.</div>
+<p><b>Дұрыс әрекет:</b> сілтемені ашпаңыз және ешқандай код не карта дерегін жібермеңіз. Банктің ресми қосымшасы немесе картадағы ресми нөмір арқылы өзіңіз хабарласыңыз.</p></div>
+<div class="card"><div class="ico">💼</div><span class="pill">3-мысал · Жалған жұмыс ұсынысы</span><h3>«Күніне 100 000 теңге табыс!»</h3>
+<p>Мессенджерден тәжірибесіз-ақ күніне 100 000 теңге табуға болатыны туралы ұсыныс алдыңыз. Жұмыс беруші нақты міндеттерді түсіндірмейді, бірақ тіркелу үшін алдын ала ақша аударуды сұрайды.</p>
+<div class="tip"><b>Күмәнді белгілері:</b><br>• Тым жоғары әрі кепілдендірілген табыс;<br>• Жұмыс міндеттерінің түсініксіз болуы;<br>• Компания туралы ақпараттың болмауы;<br>• Жұмысқа қабылдау үшін ақша сұрау.</div>
+<p><b>Дұрыс әрекет:</b> ақша аудармаңыз, компанияны және бос жұмыс орнын ресми дереккөздерден тексеріңіз. Жеке деректеріңізді бейтаныс адамдарға бермеңіз.</p></div>
+</div>
+<div class="card" style="margin-top:22px">
+<div class="ico">🛡️</div><h3>Есте сақтаңыз!</h3><p style="margin-bottom:0">Күмәнді ұсынысқа тап болсаңыз, бірден әрекет етпеңіз. Ақпаратты тексеріңіз, сілтемелерге асығыс өтпеңіз және құпия деректеріңізді ешкімге бермеңіз. Цифрлық қауіпсіздік — әр адамның жауапкершілігі.</p>
+</div>
+</div></section>
+<section class="alt" id="help"><div class="wrap"><div class="section-head"><div class="eyebrow">ЖЕДЕЛ КӨМЕК</div><h2>Алданып қалсаңыз не істеу керек?</h2></div>
+<div class="cards"><div class="card"><h3>1. Банкке хабарласыңыз</h3><p>Картаны бұғаттап, операцияны тоқтатуды сұраңыз. Нөмірді картадан немесе ресми қосымшадан алыңыз.</p></div>
+<div class="card"><h3>2. Полицияға жүгініңіз</h3><p><a href="tel:102"><b>102</b></a> нөміріне қоңырау шалыңыз. Чектерді, хат-хабарды, скриншоттарды сақтаңыз.</p></div>
+<div class="card"><h3>3. Қауіпті сайт туралы хабарлаңыз</h3><p>Фишинг пен бұзу оқиғалары бойынша KZ-CERT: <a href="tel:1400"><b>1400</b></a>.</p></div></div></div></section>
+<section class="alt" id="qr"><div class="wrap two"><div><div class="eyebrow">ЖЫЛДАМ ӨТІНІМ</div><h2>QR-код арқылы өтінім беру</h2><p>Телефон камерасын QR-кодқа бағыттап, шыққан сілтемені ашыңыз. Өтінім формасы бірден ашылады.</p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScKjR0dZST38Z_NKfYnQlXaipIoMR3f0nRcb9mRswXeTZ_LBw/viewform" target="_blank" rel="noopener">Сілтеме арқылы ашу</a></div>
+<div class="card" style="text-align:center"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAj4AAAI+CAAAAACZWV9wAAAgAElEQVR4AezBMaplWxbEQGn+g1a76SzYHO5rvlERxj//fGX8889Xxj//fGX8889Xxj//fGX8889Xxj//fGX8889Xxj//fGX8889Xxj//fGX8889Xxj//fGX8889Xxj//fGX8889Xxj//fGX8889Xxj//fGX8889Xxj//fGX8889Xxj//fGX8889Xxj//fGX8889Xxj//fGX8889Xxk3+Wiz5Jl7JipvcYsmKJSuW3OKV/LW4GTf5a7Hkm3glK25yiyUrlqxYcotX8tfiZtzkr8WSb+KVrLjJLZasWLJiyS1eyV+Lm3GTvxZLvolXsuImt1iyYsmKJbd4JX8tbsZN/los+SZeyYqb3GLJiiUrltzilfy1uBk3+Wux5Jt4JStucoslK5asWHKLV/LX4mbc5K/Fkm/ilay4yS2WrFiyYsktXslfi5txk78WS76JV7LiJrdYsmLJiiW3eCV/LW7GTf5aLPkmXsmKm9xiyYolK5bc4pX8tbgZN/lrseSbeCUrbnKLJSuWrFhyi1fy1+Jm3OSvxZJv4pWsuMktlqxYsmLJLV7JX4ubcZO/Fku+iVey4ia3WLJiyYolt3glfy1uxk3+Wiz5Jl7JipvcYsmKJSuW3OKV/LW4GTf5a7Hkm3glK25yiyUrlqxYcotX8tfiZtxkxS/Iim/kFr8nK26y4iYrbrJiyYpfkBU34yYrfkFWfCO3+D1ZcZMVN1lxkxVLVvyCrLgZN1nxC7LiG7nF78mKm6y4yYqbrFiy4hdkxc24yYpfkBXfyC1+T1bcZMVNVtxkxZIVvyArbsZNVvyCrPhGbvF7suImK26y4iYrlqz4BVlxM26y4hdkxTdyi9+TFTdZcZMVN1mxZMUvyIqbcZMVvyArvpFb/J6suMmKm6y4yYolK35BVtyMm6z4BVnxjdzi92TFTVbcZMVNVixZ8Quy4mbcZMUvyIpv5Ba/JytusuImK26yYsmKX5AVN+MmK35BVnwjt/g9WXGTFTdZcZMVS1b8gqy4GTdZ8Quy4hu5xe/JipusuMmKm6xYsuIXZMXNuMmKX5AV38gtfk9W3GTFTVbcZMWSFb8gK27GTVb8gqz4Rm7xe7LiJitusuImK5as+AVZcTNusuIXZMU3covfkxU3WXGTFTdZsWTFL8iKm3GTFUtexZIVN1mxZMWSWyxZ8Ur+WrySFUtexZIVN+MmK5a8iiUrbrJiyYolt1iy4pX8tXglK5a8iiUrbsZNVix5FUtW3GTFkhVLbrFkxSv5a/FKVix5FUtW3IybrFjyKpasuMmKJSuW3GLJilfy1+KVrFjyKpasuBk3WbHkVSxZcZMVS1YsucWSFa/kr8UrWbHkVSxZcTNusmLJq1iy4iYrlqxYcoslK17JX4tXsmLJq1iy4mbcZMWSV7FkxU1WLFmx5BZLVrySvxavZMWSV7Fkxc24yYolr2LJipusWLJiyS2WrHglfy1eyYolr2LJiptxkxVLXsWSFTdZsWTFklssWfFK/lq8khVLXsWSFTfjJiuWvIolK26yYsmKJbdYsuKV/LV4JSuWvIolK27GTVYseRVLVtxkxZIVS26xZMUr+WvxSlYseRVLVtyMm6xY8iqWrLjJiiUrltxiyYpX8tfilaxY8iqWrLgZN1mx5FUsWXGTFUtWLLnFkhWv5K/FK1mx5FUsWXEzbrJiyatYsuImK5asWHKLJSteyV+LV7JiyatYsuJm3GTFklexZMUrucUrWfFKvombfBNLVix5FUtW3IybrFjyKpaseCW3eCUrXsk3cZNvYsmKJa9iyYqbcZMVS17FkhWv5BavZMUr+SZu8k0sWbHkVSxZcTNusmLJq1iy4pXc4pWseCXfxE2+iSUrlryKJStuxk1WLHkVS1a8klu8khWv5Ju4yTexZMWSV7Fkxc24yYolr2LJildyi1ey4pV8Ezf5JpasWPIqlqy4GTdZseRVLFnxSm7xSla8km/iJt/EkhVLXsWSFTfjJiuWvIolK17JLV7JilfyTdzkm1iyYsmrWLLiZtxkxZJXsWTFK7nFK1nxSr6Jm3wTS1YseRVLVtyMm6xY8iqWrHglt3glK17JN3GTb2LJiiWvYsmKm3GTFUtexZIVr+QWr2TFK/kmbvJNLFmx5FUsWXEzbrJiyatYsuKV3OKVrHgl38RNvoklK5a8iiUrbsZNVix5FUtWvJJbvJIVr+SbuMk3sWTFklexZMXNuMmKJa9iyYpXcotXsuKVfBM3+SaWrFjyKpasuBk3WbHkVSxZ8Ur+v2LJiiWvYsktXsmKJa9iyYqbcZMVS17FkhWv5P8rlqxY8iqW3OKVrFjyKpasuBk3WbHkVSxZ8Ur+v2LJiiWvYsktXsmKJa9iyYqbcZMVS17FkhWv5P8rlqxY8iqW3OKVrFjyKpasuBk3WbHkVSxZ8Ur+v2LJiiWvYsktXsmKJa9iyYqbcZMVS17FkhWv5P8rlqxY8iqW3OKVrFjyKpasuBk3WbHkVSxZ8Ur+v2LJiiWvYsktXsmKJa9iyYqbcZMVS17FkhWv5P8rlqxY8iqW3OKVrFjyKpasuBk3WbHkVSxZ8Ur+v2LJiiWvYsktXsmKJa9iyYqbcZMVS17FkhWv5P8rlqxY8iqW3OKVrFjyKpasuBk3WbHkVSxZ8Ur+v2LJiiWvYsktXsmKJa9iyYqbcZMVS17FkhWv5P8rlqxY8iqW3OKVrFjyKpasuBk3WbHkVSxZ8Ur+v2LJiiWvYsktXsmKJa9iyYqbcZMVS17FkhWv5P8rlqxY8iqW3OKVrFjyKpasuBk3WfELsuImK5asuMmKJSuWrFjy12LJiiUrfkFW3IybrPgFWXGTFUtW3GTFkhVLViz5a7FkxZIVvyArbsZNVvyCrLjJiiUrbrJiyYolK5b8tViyYsmKX5AVN+MmK35BVtxkxZIVN1mxZMWSFUv+WixZsWTFL8iKm3GTFb8gK26yYsmKm6xYsmLJiiV/LZasWLLiF2TFzbjJil+QFTdZsWTFTVYsWbFkxZK/FktWLFnxC7LiZtxkxS/IipusWLLiJiuWrFiyYslfiyUrlqz4BVlxM26y4hdkxU1WLFlxkxVLVixZseSvxZIVS1b8gqy4GTdZ8Quy4iYrlqy4yYolK5asWPLXYsmKJSt+QVbcjJus+AVZcZMVS1bcZMWSFUtWLPlrsWTFkhW/ICtuxk1W/IKsuMmKJStusmLJiiUrlvy1WLJiyYpfkBU34yYrfkFW3GTFkhU3WbFkxZIVS/5aLFmxZMUvyIqbcZMVvyArbrJiyYqbrFiyYsmKJX8tlqxYsuIXZMXNuMmKX5AVN1mxZMVNVixZsWTFkr8WS1YsWfELsuJm3OSvxZIVS1YsWbFkxZIVS1YsWbFkxZIVS1YsWbHkr8XNuMlfiyUrlqxYsmLJiiUrlqxYsmLJiiUrlqxYsmLJX4ubcZO/FktWLFmxZMWSFUtWLFmxZMWSFUtWLFmxZMWSvxY34yZ/LZasWLJiyYolK5asWLJiyYolK5asWLJiyYolfy1uxk3+WixZsWTFkhVLVixZsWTFkhVLVixZsWTFkhVL/lrcjJv8tViyYsmKJSuWrFiyYsmKJSuWrFiyYsmKJSuW/LW4GTf5a7FkxZIVS1YsWbFkxZIVS1YsWbFkxZIVS1Ys+WtxM27y12LJiiUrlqxYsmLJiiUrlqxYsmLJiiUrlqxY8tfiZtzkr8WSFUtWLFmxZMWSFUtWLFmxZMWSFUtWLFmx5K/FzbjJX4slK5asWLJiyYolK5asWLJiyYolK5asWLJiyV+Lm3GTvxZLVixZsWTFkhVLVixZsWTFkhVLVixZsWTFkr8WN+Mmfy2WrFiyYsmKJSuWrFiyYsmKJSuWrFiyYsmKJX8tbsZN/losWbFkxZIVS1YsWbFkxZIVS1YsWbFkxZIVS/5a3Iyb/LVYsmLJiiUrlqxYsmLJiiUrlqxYsmLJiiUrlvy1uBn/HXKLm7yKJSuWvIol38RNVvx3GP8dcoubvIolK5a8iiXfxE1W/HcY/x1yi5u8iiUrlryKJd/ETVb8dxj/HXKLm7yKJSuWvIol38RNVvx3GP8dcoubvIolK5a8iiXfxE1W/HcY/x1yi5u8iiUrlryKJd/ETVb8dxj/HXKLm7yKJSuWvIol38RNVvx3GP8dcoubvIolK5a8iiXfxE1W/HcY/x1yi5u8iiUrlryKJd/ETVb8dxj/HXKLm7yKJSuWvIol38RNVvx3GP8dcoubvIolK5a8iiXfxE1W/HcY/x1yi5u8iiUrlryKJd/ETVb8dxj/HXKLm7yKJSuWvIol38RNVvx3GP8dcoubvIolK5a8iiXfxE1W/HcYN7nFklssWXGTFTf5Jpbc4pXc4pXcYsmKX5AVN+Mmt1hyiyUrbrLiJt/Eklu8klu8klssWfELsuJm3OQWS26xZMVNVtzkm1hyi1dyi1dyiyUrfkFW3Iyb3GLJLZasuMmKm3wTS27xSm7xSm6xZMUvyIqbcZNbLLnFkhU3WXGTb2LJLV7JLV7JLZas+AVZcTNucoslt1iy4iYrbvJNLLnFK7nFK7nFkhW/ICtuxk1useQWS1bcZMVNvoklt3glt3glt1iy4hdkxc24yS2W3GLJipusuMk3seQWr+QWr+QWS1b8gqy4GTe5xZJbLFlxkxU3+SaW3OKV3OKV3GLJil+QFTfjJrdYcoslK26y4ibfxJJbvJJbvJJbLFnxC7LiZtzkFktusWTFTVbc5JtYcotXcotXcoslK35BVtyMm9xiyS2WrLjJipt8E0tu8Upu8UpusWTFL8iKm3GTWyy5xZIVN1lxk29iyS1eyS1eyS2WrPgFWXEzbnKLJbdYsuImK27yTSy5xSu5xSu5xZIVvyArbsYrWXGTFTdZcZMVr2TF78mKX5AVr+QWN1nxynglK26y4iYrbrLilaz4PVnxC7LildziJiteGa9kxU1W3GTFTVa8khW/Jyt+QVa8klvcZMUr45WsuMmKm6y4yYpXsuL3ZMUvyIpXcoubrHhlvJIVN1lxkxU3WfFKVvyerPgFWfFKbnGTFa+MV7LiJitusuImK17Jit+TFb8gK17JLW6y4pXxSlbcZMVNVtxkxStZ8Xuy4hdkxSu5xU1WvDJeyYqbrLjJipuseCUrfk9W/IKseCW3uMmKV8YrWXGTFTdZcZMVr2TF78mKX5AVr+QWN1nxynglK26y4iYrbrLilaz4PVnxC7LildziJiteGa9kxU1W3GTFTVa8khW/Jyt+QVa8klvcZMUr45WsuMmKm6y4yYpXsuL3ZMUvyIpXcoubrHhlvJIVN1lxkxU3WfFKVvyerPgFWfFKbnGTFa+MV7LiJitusuImK17Jit+TFb8gK17JLW6y4pVxkxXfyDexZMWSX4glK5bcYsktlryKJSuW/ELcjJus+Ea+iSUrlvxCLFmx5BZLbrHkVSxZseQX4mbcZMU38k0sWbHkF2LJiiW3WHKLJa9iyYolvxA34yYrvpFvYsmKJb8QS1YsucWSWyx5FUtWLPmFuBk3WfGNfBNLViz5hViyYsktltxiyatYsmLJL8TNuMmKb+SbWLJiyS/EkhVLbrHkFktexZIVS34hbsZNVnwj38SSFUt+IZasWHKLJbdY8iqWrFjyC3EzbrLiG/kmlqxY8guxZMWSWyy5xZJXsWTFkl+Im3GTFd/IN7FkxZJfiCUrltxiyS2WvIolK5b8QtyMm6z4Rr6JJSuW/EIsWbHkFktuseRVLFmx5BfiZtxkxTfyTSxZseQXYsmKJbdYcoslr2LJiiW/EDfjJiu+kW9iyYolvxBLViy5xZJbLHkVS1Ys+YW4GTdZ8Y18E0tWLPmFWLJiyS2W3GLJq1iyYskvxM24yYpv5JtYsmLJL8SSFUtuseQWS17FkhVLfiFuxk2+id+TFb8nK76RW9zkFjd5FUtWfGPc5Jv4PVnxe7LiG7nFTW5xk1exZMU3xk2+id+TFb8nK76RW9zkFjd5FUtWfGPc5Jv4PVnxe7LiG7nFTW5xk1exZMU3xk2+id+TFb8nK76RW9zkFjd5FUtWfGPc5Jv4PVnxe7LiG7nFTW5xk1exZMU3xk2+id+TFb8nK76RW9zkFjd5FUtWfGPc5Jv4PVnxe7LiG7nFTW5xk1exZMU3xk2+id+TFb8nK76RW9zkFjd5FUtWfGPc5Jv4PVnxe7LiG7nFTW5xk1exZMU3xk2+id+TFb8nK76RW9zkFjd5FUtWfGPc5Jv4PVnxe7LiG7nFTW5xk1exZMU3xk2+id+TFb8nK76RW9zkFjd5FUtWfGPc5Jv4PVnxe7LiG7nFTW5xk1exZMU3xk1usWTFklsseRXfyC1usmLJiiWv4ibfxJIVS25xM25yiyUrltxiyav4Rm5xkxVLVix5FTf5JpasWHKLm3GTWyxZseQWS17FN3KLm6xYsmLJq7jJN7FkxZJb3Iyb3GLJiiW3WPIqvpFb3GTFkhVLXsVNvoklK5bc4mbc5BZLViy5xZJX8Y3c4iYrlqxY8ipu8k0sWbHkFjfjJrdYsmLJLZa8im/kFjdZsWTFkldxk29iyYolt7gZN7nFkhVLbrHkVXwjt7jJiiUrlryKm3wTS1YsucXNuMktlqxYcoslr+IbucVNVixZseRV3OSbWLJiyS1uxk1usWTFklsseRXfyC1usmLJiiWv4ibfxJIVS25xM25yiyUrltxiyav4Rm5xkxVLVix5FTf5JpasWHKLm3GTWyxZseQWS17FN3KLm6xYsmLJq7jJN7FkxZJb3Iyb3GLJiiW3WPIqvpFb3GTFkhVLXsVNvoklK5bc4mbc5BZLViy5xZJX8Y3c4iYrlqxY8ipu8k0sWbHkFjfjJrdYsmLJLZa8im/kFjdZsWTFkldxk29iyYolt7gZr2TFkhVLVtzkVSy5xZJbLFlxk1ex5FV8I9/EK+OVrFiyYsmKm7yKJbdYcoslK27yKpa8im/km3hlvJIVS1YsWXGTV7HkFktusWTFTV7FklfxjXwTr4xXsmLJiiUrbvIqltxiyS2WrLjJq1jyKr6Rb+KV8UpWLFmxZMVNXsWSWyy5xZIVN3kVS17FN/JNvDJeyYolK5asuMmrWHKLJbdYsuImr2LJq/hGvolXxitZsWTFkhU3eRVLbrHkFktW3ORVLHkV38g38cp4JSuWrFiy4iavYsktltxiyYqbvIolr+Ib+SZeGa9kxZIVS1bc5FUsucWSWyxZcZNXseRVfCPfxCvjlaxYsmLJipu8iiW3WHKLJStu8iqWvIpv5Jt4ZbySFUtWLFlxk1ex5BZLbrFkxU1exZJX8Y18E6+MV7JiyYolK27yKpbcYsktlqy4yatY8iq+kW/ilfFKVixZsWTFTV7FklssucWSFTd5FUtexTfyTbwyXsmKJSuWrLjJq1hyiyW3WLLiJq9iyav4Rr6JV8Y3suKV3GLJLV7JN7HkFktWLFmx5BZLVtxkxU1ucTO+kRWv5BZLbvFKvoklt1iyYsmKJbdYsuImK25yi5vxjax4JbdYcotX8k0sucWSFUtWLLnFkhU3WXGTW9yMb2TFK7nFklu8km9iyS2WrFiyYsktlqy4yYqb3OJmfCMrXsktltzilXwTS26xZMWSFUtusWTFTVbc5BY34xtZ8UpuseQWr+SbWHKLJSuWrFhyiyUrbrLiJre4Gd/IildyiyW3eCXfxJJbLFmxZMWSWyxZcZMVN7nFzfhGVrySWyy5xSv5JpbcYsmKJSuW3GLJipusuMktbsY3suKV3GLJLV7JN7HkFktWLFmx5BZLVtxkxU1ucTO+kRWv5BZLbvFKvoklt1iyYsmKJbdYsuImK25yi5vxjax4JbdYcotX8k0sucWSFUtWLLnFkhU3WXGTW9yMb2TFK7nFklu8km9iyS2WrFiyYsktlqy4yYqb3OJmfCMrXsktltzilXwTS26xZMWSFUtusWTFTVbc5BY34xtZ8UpuseQWr+SbWHKLJSuWrFhyiyUrbrLiJre4Ga9kxStZcZMVr2TFK1mxZMWSFUtWLFmx5FXc5BZLVixZcTNeyYpXsuImK17JileyYsmKJSuWrFiyYsmruMktlqxYsuJmvJIVr2TFTVa8khWvZMWSFUtWLFmxZMWSV3GTWyxZsWTFzXglK17JipuseCUrXsmKJSuWrFiyYsmKJa/iJrdYsmLJipvxSla8khU3WfFKVrySFUtWLFmxZMWSFUtexU1usWTFkhU345WseCUrbrLilax4JSuWrFiyYsmKJSuWvIqb3GLJiiUrbsYrWfFKVtxkxStZ8UpWLFmxZMWSFUtWLHkVN7nFkhVLVtyMV7Lilay4yYpXsuKVrFiyYsmKJSuWrFjyKm5yiyUrlqy4Ga9kxStZcZMVr2TFK1mxZMWSFUtWLFmx5FXc5BZLVixZcTNeyYpXsuImK17JileyYsmKJSuWrFiyYsmruMktlqxYsuJmvJIVr2TFTVa8khWvZMWSFUtWLFmxZMWSV3GTWyxZsWTFzXglK17JipuseCUrXsmKJSuWrFiyYsmKJa/iJrdYsmLJipvxSla8khU3WfFKVrySFUtWLFmxZMWSFUtexU1usWTFkhU345WseCUrbrLilax4JSuWrFiyYsmKJSuWvIqb3GLJiiUrbsYrucWSV7Hkr8WSFUt+L17JLZasuMk3cTNeyS2WvIolfy2WrFjye/FKbrFkxU2+iZvxSm6x5FUs+WuxZMWS34tXcoslK27yTdyMV3KLJa9iyV+LJSuW/F68klssWXGTb+JmvJJbLHkVS/5aLFmx5PfildxiyYqbfBM345XcYsmrWPLXYsmKJb8Xr+QWS1bc5Ju4Ga/kFktexZK/FktWLPm9eCW3WLLiJt/EzXglt1jyKpb8tViyYsnvxSu5xZIVN/kmbsYrucWSV7Hkr8WSFUt+L17JLZasuMk3cTNeyS2WvIolfy2WrFjye/FKbrFkxU2+iZvxSm6x5FUs+WuxZMWS34tXcoslK27yTdyMV3KLJa9iyV+LJSuW/F68klssWXGTb+JmvJJbLHkVS/5aLFmx5PfildxiyYqbfBM345XcYsmrWPLXYsmKJb8Xr+QWS1bc5Ju4Ga/kFt/ILW6yYsmKV7Jiyau4yYqbrFiyYsmKJSt+wXglt/hGbnGTFUtWvJIVS17FTVbcZMWSFUtWLFnxC8YrucU3coubrFiy4pWsWPIqbrLiJiuWrFiyYsmKXzBeyS2+kVvcZMWSFa9kxZJXcZMVN1mxZMWSFUtW/ILxSm7xjdziJiuWrHglK5a8ipusuMmKJSuWrFiy4heMV3KLb+QWN1mxZMUrWbHkVdxkxU1WLFmxZMWSFb9gvJJbfCO3uMmKJSteyYolr+ImK26yYsmKJSuWrPgF45Xc4hu5xU1WLFnxSlYseRU3WXGTFUtWLFmxZMUvGK/kFt/ILW6yYsmKV7Jiyau4yYqbrFiyYsmKJSt+wXglt/hGbnGTFUtWvJIVS17FTVbcZMWSFUtWLFnxC8YrucU3coubrFiy4pWsWPIqbrLiJiuWrFiyYsmKXzBeyS2+kVvcZMWSFa9kxZJXcZMVN1mxZMWSFUtW/ILxSm7xjdziJiuWrHglK5a8ipusuMmKJSuWrFiy4heMV3KLb+QWN1mxZMUrWbHkVdxkxU1WLFmxZMWSFb9gvJIVS1bc5FUsWbFkxU1WLHkVr+QXYsktfkFW3IxXsmLJipu8iiUrlqy4yYolr+KV/EIsucUvyIqb8UpWLFlxk1exZMWSFTdZseRVvJJfiCW3+AVZcTNeyYolK27yKpasWLLiJiuWvIpX8gux5Ba/ICv+xxwc5EiSJEEMJP//aO5VLwY4ElE9K3IzXsmKJStu8iqWrFiy4iYrlryKV/KFWHKLL8iKm/FKVixZcZNXsWTFkhU3WbHkVbySL8SSW3xBVtyMV7JiyYqbvIolK5asuMmKJa/ilXwhltziC7LiZrySFUtW3ORVLFmxZMVNVix5Fa/kC7HkFl+QFTfjlaxYsuImr2LJiiUrbrJiyat4JV+IJbf4gqy4Ga9kxZIVN3kVS1YsWXGTFUtexSv5Qiy5xRdkxc14JSuWrLjJq1iyYsmKm6xY8ipeyRdiyS2+ICtuxitZsWTFTV7FkhVLVtxkxZJX8Uq+EEtu8QVZcTNeyYolK27yKpasWLLiJiuWvIpX8oVYcosvyIqb8UpWLFlxk1exZMWSFTdZseRVvJIvxJJbfEFW3IybrFhyiyUrbrLiJiuWrFhyiyWvYslv4ia3eCUrbrLiZtxkxZJbLFlxkxU3WbFkxZJbLHkVS34TN7nFK1lxkxU34yYrltxiyYqbrLjJiiUrltxiyatY8pu4yS1eyYqbrLgZN1mx5BZLVtxkxU1WLFmx5BZLXsWS38RNbvFKVtxkxc24yYolt1iy4iYrbrJiyYolt1jyKpb8Jm5yi1ey4iYrbsZNViy5xZIVN1lxkxVLViy5xZJXseQ3cZNbvJIVN1lxM26yYsktlqy4yYqbrFiyYsktlryKJb+Jm9zilay4yYqbcZMVS26xZMVNVtxkxZIVS26x5FUs+U3c5BavZMVNVtyMm6xYcoslK26y4iYrlqxYcoslr2LJb+Imt3glK26y4mbcZMWSWyxZcZMVN1mxZMWSWyx5FUt+Eze5xStZcZMVN+MmK5bcYsmKm6y4yYolK5bcYsmrWPKbuMktXsmKm6y4GTdZseQWS1bcZMVNVixZseQWS17Fkt/ETW7xSlbcZMXNuMmKJbdYsuImK26yYsmKJbdY8iqW/CZucotXsuImK27GTVYsucWSFTdZcZMVS1YsucWSV7HkN3GTW7ySFTdZcTO+JyuW/LVYcoslK5asWLLildxiyfdiyS1uxvdkxZK/FktusWTFkhVLVrySWyz5Xiy5xc34nqxY8tdiyS2WrFiyYsmKV3KLJd+LJbe4Gd+TFUv+Wiy5xZIVS1YsWVLXgOsAABpMSURBVPFKbrHke7HkFjfje7JiyV+LJbdYsmLJiiUrXsktlnwvltziZnxPViz5a7HkFktWLFmxZMUrucWS78WSW9yM78mKJX8tltxiyYolK5aseCW3WPK9WHKLm/E9WbHkr8WSWyxZsWTFkhWv5BZLvhdLbnEzvicrlvy1WHKLJSuWrFiy4pXcYsn3Ysktbsb3ZMWSvxZLbrFkxZIVS1a8klss+V4sucXN+J6sWPLXYsktlqxYsmLJildyiyXfiyW3uBnfkxVL/losucWSFUtWLFnxSm6x5Hux5BY343uyYslfiyW3WLJiyYolK17JLZZ8L5bc4mZ8T1Ys+Wux5BZLVixZsWTFK7nFku/FklvcjJusWPIqfiMrbrLiJiuWvIolt7jJq3glX4hXxk1WLHkVv5EVN1lxkxVLXsWSW9zkVbySL8Qr4yYrlryK38iKm6y4yYolr2LJLW7yKl7JF+KVcZMVS17Fb2TFTVbcZMWSV7HkFjd5Fa/kC/HKuMmKJa/iN7LiJitusmLJq1hyi5u8ilfyhXhl3GTFklfxG1lxkxU3WbHkVSy5xU1exSv5QrwybrJiyav4jay4yYqbrFjyKpbc4iav4pV8IV4ZN1mx5FX8RlbcZMVNVix5FUtucZNX8Uq+EK+Mm6xY8ip+IytusuImK5a8iiW3uMmreCVfiFfGTVYseRW/kRU3WXGTFUtexZJb3ORVvJIvxCvjJiuWvIrfyIqbrLjJiiWvYsktbvIqXskX4pVxkxVLXsVvZMVNVtxkxZJXseQWN3kVr+QL8cq4yYolr+I3suImK26yYsmrWHKLm7yKV/KFeGXcZMWSV/EbWXGTFTdZseRVLLnFTV7FK/lCvDL+LXkVS26xZMWSW7ySFUtexZJbvJIVS1bcZMXN+LfkVSy5xZIVS27xSlYseRVLbvFKVixZcZMVN+Pfklex5BZLViy5xStZseRVLLnFK1mxZMVNVtyMf0texZJbLFmx5BavZMWSV7HkFq9kxZIVN1lxM/4teRVLbrFkxZJbvJIVS17Fklu8khVLVtxkxc34t+RVLLnFkhVLbvFKVix5FUtu8UpWLFlxkxU349+SV7HkFktWLLnFK1mx5FUsucUrWbFkxU1W3Ix/S17FklssWbHkFq9kxZJXseQWr2TFkhU3WXEz/i15FUtusWTFklu8khVLXsWSW7ySFUtW3GTFzfi35FUsucWSFUtu8UpWLHkVS27xSlYsWXGTFTfj35JXseQWS1YsucUrWbHkVSy5xStZsWTFTVbcjH9LXsWSWyxZseQWr2TFklex5BavZMWSFTdZcTP+LXkVS26xZMWSW7ySFUtexZJbvJIVS1bcZMXN+LfkVSy5xZIVS27xSlYseRVLbvFKVixZcZMVN+M3cosvyIolK17Jb+KVrFiyYsmruMn34mb8Rm7xBVmxZMUr+U28khVLVix5FTf5XtyM38gtviArlqx4Jb+JV7JiyYolr+Im34ub8Ru5xRdkxZIVr+Q38UpWLFmx5FXc5HtxM34jt/iCrFiy4pX8Jl7JiiUrlryKm3wvbsZv5BZfkBVLVryS38QrWbFkxZJXcZPvxc34jdziC7JiyYpX8pt4JSuWrFjyKm7yvbgZv5FbfEFWLFnxSn4Tr2TFkhVLXsVNvhc34zdyiy/IiiUrXslv4pWsWLJiyau4yffiZvxGbvEFWbFkxSv5TbySFUtWLHkVN/le3IzfyC2+ICuWrHglv4lXsmLJiiWv4ibfi5vxG7nFF2TFkhWv5DfxSlYsWbHkVdzke3EzfiO3+IKsWLLilfwmXsmKJSuWvIqbfC9uxm/kFl+QFUtWvJLfxCtZsWTFkldxk+/FzXglt1jym/iNrLjJiiUrXsmKm6y4yYqb3GLJipusuBmv5BZLfhO/kRU3WbFkxStZcZMVN1lxk1ssWXGTFTfjldxiyW/iN7LiJiuWrHglK26y4iYrbnKLJStusuJmvJJbLPlN/EZW3GTFkhWvZMVNVtxkxU1usWTFTVbcjFdyiyW/id/IipusWLLilay4yYqbrLjJLZasuMmKm/FKbrHkN/EbWXGTFUtWvJIVN1lxkxU3ucWSFTdZcTNeyS2W/CZ+IytusmLJiley4iYrbrLiJrdYsuImK27GK7nFkt/Eb2TFTVYsWfFKVtxkxU1W3OQWS1bcZMXNeCW3WPKb+I2suMmKJSteyYqbrLjJipvcYsmKm6y4Ga/kFkt+E7+RFTdZsWTFK1lxkxU3WXGTWyxZcZMVN+OV3GLJb+I3suImK5aseCUrbrLiJitucoslK26y4ma8klss+U38RlbcZMWSFa9kxU1W3GTFTW6xZMVNVtyMV3KLJb+J38iKm6xYsuKVrLjJipusuMktlqy4yYqb8UpuseQ38RtZcZMVS1a8khU3WXGTFTe5xZIVN1lxM26yYslv4ia3WLLiJq/iJiuWrFiyYsmKJbd4Jb+JV8ZNViz5TdzkFktW3ORV3GTFkhVLVixZseQWr+Q38cq4yYolv4mb3GLJipu8ipusWLJiyYolK5bc4pX8Jl4ZN1mx5Ddxk1ssWXGTV3GTFUtWLFmxZMWSW7yS38Qr4yYrlvwmbnKLJStu8ipusmLJiiUrlqxYcotX8pt4ZdxkxZLfxE1usWTFTV7FTVYsWbFkxZIVS27xSn4Tr4ybrFjym7jJLZasuMmruMmKJSuWrFiyYsktXslv4pVxkxVLfhM3ucWSFTd5FTdZsWTFkhVLViy5xSv5TbwybrJiyW/iJrdYsuImr+ImK5asWLJiyYolt3glv4lXxk1WLPlN3OQWS1bc5FXcZMWSFUtWLFmx5Bav5DfxyrjJiiW/iZvcYsmKm7yKm6xYsmLJiiUrltzilfwmXhk3WbHkN3GTWyxZcZNXcZMVS1YsWbFkxZJbvJLfxCvjJiuW/CZucoslK27yKm6yYsmKJSuWrFhyi1fym3hl3GTFkt/ETW6xZMVNXsVNVixZsWTFkhVLbvFKfhOvjJt8IZasWPIqltxiyRfiJitusmLJiiUrbrLiJre4GTf5QixZseRVLLnFki/ETVbcZMWSFUtW3GTFTW5xM27yhViyYsmrWHKLJV+Im6y4yYolK5asuMmKm9ziZtzkC7FkxZJXseQWS74QN1lxkxVLVixZcZMVN7nFzbjJF2LJiiWvYsktlnwhbrLiJiuWrFiy4iYrbnKLm3GTL8SSFUtexZJbLPlC3GTFTVYsWbFkxU1W3OQWN+MmX4glK5a8iiW3WPKFuMmKm6xYsmLJipusuMktbsZNvhBLVix5FUtuseQLcZMVN1mxZMWSFTdZcZNb3IybfCGWrFjyKpbcYskX4iYrbrJiyYolK26y4ia3uBk3+UIsWbHkVSy5xZIvxE1W3GTFkhVLVtxkxU1ucTNu8oVYsmLJq1hyiyVfiJusuMmKJSuWrLjJipvc4mbc5AuxZMWSV7HkFku+EDdZcZMVS1YsWXGTFTe5xc24yRdiyYolr2LJLZZ8IW6y4iYrlqxYsuImK25yi5txky/EkhVLXsWSWyz5QtxkxU1WLFmxZMVNVtzkFjfjJiuW3OKV3OImt7jJLZas+I3cYsktlnwvlqy4GTdZseQWr+QWN7nFTW6xZMVv5BZLbrHke7Fkxc24yYolt3glt7jJLW5yiyUrfiO3WHKLJd+LJStuxk1WLLnFK7nFTW5xk1ssWfEbucWSWyz5XixZcTNusmLJLV7JLW5yi5vcYsmK38gtltxiyfdiyYqbcZMVS27xSm5xk1vc5BZLVvxGbrHkFku+F0tW3IybrFhyi1dyi5vc4ia3WLLiN3KLJbdY8r1YsuJm3GTFklu8klvc5BY3ucWSFb+RWyy5xZLvxZIVN+MmK5bc4pXc4ia3uMktlqz4jdxiyS2WfC+WrLgZN1mx5Bav5BY3ucVNbrFkxW/kFktuseR7sWTFzbjJiiW3eCW3uMktbnKLJSt+I7dYcosl34slK27GTVYsucUrucVNbnGTWyxZ8Ru5xZJbLPleLFlxM26yYsktXsktbnKLm9xiyYrfyC2W3GLJ92LJiptxkxVLbvFKbnGTW9zkFktW/EZuseQWS74XS1bcjJv8JpZ8IZasWLJiyS1ucoslK5aseCX/VrwybvKbWPKFWLJiyYolt7jJLZasWLLilfxb8cq4yW9iyRdiyYolK5bc4ia3WLJiyYpX8m/FK+Mmv4klX4glK5asWHKLm9xiyYolK17JvxWvjJv8JpZ8IZasWLJiyS1ucoslK5aseCX/VrwybvKbWPKFWLJiyYolt7jJLZasWLLilfxb8cq4yW9iyRdiyYolK5bc4ia3WLJiyYpX8m/FK+Mmv4klX4glK5asWHKLm9xiyYolK17JvxWvjJv8JpZ8IZasWLJiyS1ucoslK5aseCX/VrwybvKbWPKFWLJiyYolt7jJLZasWLLilfxb8cq4yW9iyRdiyYolK5bc4ia3WLJiyYpX8m/FK+Mmv4klX4glK5asWHKLm9xiyYolK17JvxWvjJv8JpZ8IZasWLJiyS1ucoslK5aseCX/VrwybvKbWPKFWLJiyYolt7jJLZasWLLilfxb8cr4/yG3+Gvym1hyi5usWLLilaxYcotXxv8PucVfk9/EklvcZMWSFa9kxZJbvDL+f8gt/pr8Jpbc4iYrlqx4JSuW3OKV8f9DbvHX5Dex5BY3WbFkxStZseQWr4z/H3KLvya/iSW3uMmKJSteyYolt3hl/P+QW/w1+U0sucVNVixZ8UpWLLnFK+P/h9zir8lvYsktbrJiyYpXsmLJLV4Z/z/kFn9NfhNLbnGTFUtWvJIVS27xyvj/Ibf4a/KbWHKLm6xYsuKVrFhyi1fG/w+5xV+T38SSW9xkxZIVr2TFklu8Mv5/yC3+mvwmltziJiuWrHglK5bc4pXx/0Nu8dfkN7HkFjdZsWTFK1mx5BavjP8fcou/Jr+JJbe4yYolK17JiiW3eGX8/5Bb/DX5TSy5xU1WLFnxSlYsucUr4yZ/LV7JLZasWLLiJrd4JSuW3GLJiiUrlqx4JStuxk3+WrySWyxZsWTFTW7xSlYsucWSFUtWLFnxSlbcjJv8tXglt1iyYsmKm9zilaxYcoslK5asWLLilay4GTf5a/FKbrFkxZIVN7nFK1mx5BZLVixZsWTFK1lxM27y1+KV3GLJiiUrbnKLV7JiyS2WrFiyYsmKV7LiZtzkr8UrucWSFUtW3OQWr2TFklssWbFkxZIVr2TFzbjJX4tXcoslK5asuMktXsmKJbdYsmLJiiUrXsmKm3GTvxav5BZLVixZcZNbvJIVS26xZMWSFUtWvJIVN+Mmfy1eyS2WrFiy4ia3eCUrltxiyYolK5aseCUrbsZN/lq8klssWbFkxU1u8UpWLLnFkhVLVixZ8UpW3Iyb/LV4JbdYsmLJipvc4pWsWHKLJSuWrFiy4pWsuBk3+WvxSm6xZMWSFTe5xStZseQWS1YsWbFkxStZcTNu8tfildxiyYolK25yi1eyYsktlqxYsmLJiley4mbc5K/FK7nFkhVLVtzkFq9kxZJbLFmxZMWSFa9kxc24yYovyIqbvIolK26y4ia3uMmrWHKLV3KLJSteGTdZ8QVZcZNXsWTFTVbc5BY3eRVLbvFKbrFkxSvjJiu+ICtu8iqWrLjJipvc4iavYsktXsktlqx4ZdxkxRdkxU1exZIVN1lxk1vc5FUsucUrucWSFa+Mm6z4gqy4yatYsuImK25yi5u8iiW3eCW3WLLilXGTFV+QFTd5FUtW3GTFTW5xk1ex5Bav5BZLVrwybrLiC7LiJq9iyYqbrLjJLW7yKpbc4pXcYsmKV8ZNVnxBVtzkVSxZcZMVN7nFTV7Fklu8klssWfHKuMmKL8iKm7yKJStusuImt7jJq1hyi1dyiyUrXhk3WfEFWXGTV7FkxU1W3OQWN3kVS27xSm6xZMUr4yYrviArbvIqlqy4yYqb3OImr2LJLV7JLZaseGXcZMUXZMVNXsWSFTdZcZNb3ORVLLnFK7nFkhWvjJus+IKsuMmrWLLiJitucoubvIolt3glt1iy4pVxkxVfkBU3eRVLVtxkxU1ucZNXseQWr+QWS1a8Mm6yYsmrWLJiyS2W3GLJiiW3WPIqbvJfiley4mbcZMWSV7FkxZJbLLnFkhVLbrHkVdzkvxSvZMXNuMmKJa9iyYolt1hyiyUrltxiyau4yX8pXsmKm3GTFUtexZIVS26x5BZLViy5xZJXcZP/UrySFTfjJiuWvIolK5bcYsktlqxYcoslr+Im/6V4JStuxk1WLHkVS1YsucWSWyxZseQWS17FTf5L8UpW3IybrFjyKpasWHKLJbdYsmLJLZa8ipv8l+KVrLgZN1mx5FUsWbHkFktusWTFklsseRU3+S/FK1lxM26yYsmrWLJiyS2W3GLJiiW3WPIqbvJfiley4mbcZMWSV7FkxZJbLLnFkhVLbrHkVdzkvxSvZMXNuMmKJa9iyYolt1hyiyUrltxiyau4yX8pXsmKm3GTFUtexZIVS26x5BZLViy5xZJXcZP/UrySFTfjJiuWvIolK5bcYsktlqxYcoslr+Im/6V4JStuxk1WLHkVS1YsucWSWyxZseQWS17FTf5L8UpW3IybrFjyKpasWHKLJSteyYqbrLjJiiUrltzilax4JSt+Y9xkxZJXsWTFklssWfFKVtxkxU1WLFmx5BavZMUrWfEb4yYrlryKJSuW3GLJiley4iYrbrJiyYolt3glK17Jit8YN1mx5FUsWbHkFktWvJIVN1lxkxVLViy5xStZ8UpW/Ma4yYolr2LJiiW3WLLilay4yYqbrFiyYsktXsmKV7LiN8ZNVix5FUtWLLnFkhWvZMVNVtxkxZIVS27xSla8khW/MW6yYsmrWLJiyS2WrHglK26y4iYrlqxYcotXsuKVrPiNcZMVS17FkhVLbrFkxStZcZMVN1mxZMWSW7ySFa9kxW+Mm6xY8iqWrFhyiyUrXsmKm6y4yYolK5bc4pWseCUrfmPcZMWSV7FkxZJbLFnxSlbcZMVNVixZseQWr2TFK1nxG+MmK5a8iiUrltxiyYpXsuImK26yYsmKJbd4JSteyYrfGDdZseRVLFmx5BZLVrySFTdZcZMVS1YsucUrWfFKVvzGuMmKJa9iyYolt1iy4pWsuMmKm6xYsmLJLV7Jiley4jfGTVYseRVLViy5xZIVr2TFTVbcZMWSFUtu8UpWvJIVvzFusmLJq1iy4iYrlryKJbdYsmLJLZas+IKsWHKLJSuWrLgZN1mx5FUsWXGTFUtexZJbLFmx5BZLVnxBViy5xZIVS1bcjJusWPIqlqy4yYolr2LJLZasWHKLJSu+ICuW3GLJiiUrbsZNVix5FUtW3GTFklex5BZLViy5xZIVX5AVS26xZMWSFTfjJiuWvIolK26yYsmrWHKLJSuW3GLJii/IiiW3WLJiyYqbcZMVS17FkhU3WbHkVSy5xZIVS26xZMUXZMWSWyxZsWTFzbjJiiWvYsmKm6xY8iqW3GLJiiW3WLLiC7JiyS2WrFiy4mbcZMWSV7FkxU1WLHkVS26xZMWSWyxZ8QVZseQWS1YsWXEzbrJiyatYsuImK5a8iiW3WLJiyS2WrPiCrFhyiyUrlqy4GTdZseRVLFlxkxVLXsWSWyxZseQWS1Z8QVYsucWSFUtW3IybrFjyKpasuMmKJa9iyS2WrFhyiyUrviArltxiyYolK27GTVYseRVLVtxkxZJXseQWS1YsucWSFV+QFUtusWTFkhU34yYrlryKJStusmLJq1hyiyUrltxiyYovyIolt1iyYsmKm3GTFUtexZIVN1mx5FUsucWSFUtusWTFF2TFklssWbFkxc24yYovyIolK5aseCUrlnwhXsmKvyYrlryKm3GTFV+QFUtWLFnxSlYs+UK8khV/TVYseRU34yYrviArlqxYsuKVrFjyhXglK/6arFjyKm7GTVZ8QVYsWbFkxStZseQL8UpW/DVZseRV3IybrPiCrFiyYsmKV7JiyRfilaz4a7Jiyau4GTdZ8QVZsWTFkhWvZMWSL8QrWfHXZMWSV3EzbrLiC7JiyYolK17JiiVfiFey4q/JiiWv4mbcZMUXZMWSFUtWvJIVS74Qr2TFX5MVS17FzbjJii/IiiUrlqx4JSuWfCFeyYq/JiuWvIqbcZMVX5AVS1YsWfFKViz5QrySFX9NVix5FTfjJiu+ICuWrFiy4pWsWPKFeCUr/pqsWPIqbsZNVnxBVixZsWTFK1mx5AvxSlb8NVmx5FXcjJus+IKsWLJiyYpXsmLJF+KVrPhrsmLJq7gZN1nxBVmxZMWSFa9kxZIvxCtZ8ddkxZJXcTNu8tdiyRfiC7JiyYqbrFiy4iYrfiMrbrLiZtzkr8WSL8QXZMWSFTdZsWTFTVb8RlbcZMXNuMlfiyVfiC/IiiUrbrJiyYqbrPiNrLjJiptxk78WS74QX5AVS1bcZMWSFTdZ8RtZcZMVN+Mmfy2WfCG+ICuWrLjJiiUrbrLiN7LiJituxk3+Wiz5QnxBVixZcZMVS1bcZMVvZMXtf+3BsRHAQAzDMGr/oZlWjRvfpzMQmswis/A3aeEFeSE0aaHJLDRpocksNNkJTWahySwyC3+TFl6QF0KTFprMQpMWmsxCk53QZBaazCKz8Ddp4QV5ITRpocksNGmhySw02QlNZqHJLDILf5MWXpAXQpMWmsxCkxaazEKTndBkFprMIrPwN2nhBXkhNGmhySw0aaHJLDTZCU1mocksMgt/kxZekBdCkxaazEKTFprMQpOd0GQWmswis/A3aeEFeSE0aaHJLDRpocksNNkJTWahySwyC3+TFl6QF0KTFprMQpMWmsxCk53QZBaazCLnbEXO2YqcsxU5ZytyzlbknK3IOVuRc7Yi52xFztmKnLMVOWcrcs5W5JytyDlbkXO2IudsRc7ZipyzFTlnK3LOVuScrcg5W5FztiLnbEXO2YqcsxU5Z+sDQ6NtS401qzwAAAAASUVORK5CYII=" alt="Өтінім формасына апаратын QR-код" style="width:min(100%,280px);height:auto;display:block;margin:15px auto;background:white;border-radius:12px;padding:8px"><h3>Сканерлеңіз және өтінім қалдырыңыз</h3></div></div></section>
+
+
+</main>
+<footer><div class="wrap">© 2026 ANTI-SCAM · Цифрлық қауіпсіздік әр адамнан басталады.</div></footer>
+<script>
+const menu=document.querySelector('.menu'),links=document.querySelector('.links');
+menu.addEventListener('click',()=>menu.setAttribute('aria-expanded',links.classList.toggle('open')));
+links.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false')});
+
+// Сілтеме тексеруші: мекенжайдағы белгілерді бағалайды
+const official=['kaspi.kz','halykbank.kz','homebank.kz','egov.kz','gov.kz','kazpost.kz','olx.kz'];
+// Бұл домендерде кез келген адам бет аша алады, сондықтан тек дәл атауы ресми саналады
+const exact=['google.com','www.google.com','youtube.com','www.youtube.com'];
+const brands=['kaspi','halyk','homebank','egov','kazpost','olx','wildberries','whatsapp','telegram','instagram'];
+official.push('wildberries.kz','wildberries.ru','whatsapp.com','telegram.org','instagram.com');
+// Бір әрпі ғана өзгеше атауды табу (kaspl → kaspi)
+const near=(a,b)=>{if(a===b||Math.abs(a.length-b.length)>1)return false;let i=0;while(a[i]===b[i])i++;const x=a.length>=b.length?1:0,y=b.length>=a.length?1:0;return a.slice(i+x)===b.slice(i+y)};
+function analyze(text){
+  const words=text.trim().split(/\s+/);
+  const raw=(words.find(w=>/[^.]\.[^.]{2,}/.test(w))||'').replace(/^[<("«]+|[>)"».,!]+$/g,'');
+  if(!raw)return null;
+  let u;
+  try{u=new URL(/^[a-z][a-z0-9+.-]*:\/\//i.test(raw)?raw:'https://'+raw)}catch(e){return null}
+  if(!/^https?:$/.test(u.protocol)||!u.hostname.includes('.'))return null;
+  const host=u.hostname.replace(/\.$/,''),found=[];
+  let score=0;
+  const add=(p,msg)=>{score+=p;found.push(msg)};
+  const isOfficial=exact.includes(host)||official.some(d=>host===d||host.endsWith('.'+d));
+  const isIp=/^\d+\.\d+\.\d+\.\d+$/.test(host);
+  const path=(u.pathname+u.search).toLowerCase();
+  if(/^http:/i.test(raw))add(1,'«http» қолданылған: байланыс шифрланбаған, енгізген деректеріңізді ұстап алуы мүмкін.');
+  if(u.username)add(3,'Мекенжайда «@» бар: көзге көрінген атау емес, «@»-тен кейінгі сайт ашылады.');
+  if(isIp)add(3,'Атаудың орнына сандық IP-мекенжай тұр: белгілі ұйымдар бұлай сілтеме жібермейді.');
+  if(host.includes('xn--'))add(3,'Доменде латын емес әріптер бар: таныс атауға ұқсатып алдауы мүмкін.');
+  if(!isOfficial){
+    const digits=host.replace(/0/g,'o').replace(/3/g,'e').replace(/5/g,'s'),plain=[digits.replace(/1/g,'i'),digits.replace(/1/g,'l')];
+    const brand=brands.find(b=>host.includes(b));
+    const typo=['kaspi','halyk','kazpost','homebank','telegram','whatsapp'].find(b=>host.split(/[.-]/).some(x=>near(x,b)));
+    if(typo)add(3,'Атауы «'+typo+'» сөзіне өте ұқсас, бірақ бір әрпі басқа.');
+    if(brand)add(3,'«'+brand+'» атауы біздің ресми тізімде жоқ доменде тұр: жалған көшірме болуы мүмкін.');
+    else if(brands.some(b=>plain.some(x=>x.includes(b))))add(3,'Әріп орнына сан қойылып, танымал атауға ұқсатылған.');
+    if(/(login|signin|verify|secure|confirm|password)/.test(host+path))add(1,'Кіру немесе растау сөзі бар: құпиясөзіңізді сұрауы мүмкін.');
+    if(/(bonus|prize|gift|casino|money|invest|crypto|(^|[^a-z])(free|win)(?![a-z]))/.test(host+path))add(2,'Сыйлық, ұтыс немесе оңай ақша туралы сөз бар: алаяқтардың жиі қолданатын қармағы.');
+  }
+  if(['forms.gle','bit.ly','tinyurl.com','cutt.ly','t.co','is.gd','clck.ru'].includes(host))add(2,'Қысқартылған сілтеме: шын мәнінде қайда апаратыны көрінбейді.');
+  if(/\.(xyz|top|click|icu|buzz|shop|site|online)$/.test(host))add(2,'Домен соңы («.'+host.split('.').pop()+'») арзан әрі алаяқтар жиі пайдаланады.');
+  if(!isIp&&host.split('.').length>4)add(1,'Субдомендер тым көп: нақты домен жасырылуы мүмкін.');
+  if((host.match(/-/g)||[]).length>=2)add(1,'Доменде бірнеше сызықша бар.');
+  if(u.pathname.toLowerCase().endsWith('.apk'))add(3,'Телефонға қосымша (.apk) жүктетеді: зиянды бағдарлама болуы мүмкін.');
+  return {host,score,found,isOfficial};
+}
+const linkInput=document.getElementById('link'),box=document.getElementById('result');
+if(linkInput){linkInput.setAttribute("maxlength","2048");linkInput.setAttribute("aria-describedby","checker-note");}
+if(box)box.setAttribute("aria-live","polite");
+function check(){
+  box.textContent='';box.className='';
+  if(!linkInput.value.trim()){box.className='warn';box.textContent='Алдымен сілтемені енгізіңіз.';linkInput.focus();return}
+  const el=(tag,t,parent=box)=>{const n=document.createElement(tag);n.textContent=t;parent.appendChild(n);return n};
+  const r=analyze(linkInput.value);
+  if(!r){box.className='warn';el('p','Толық сілтемені енгізіңіз, мысалы: https://example.com');return}
+  const level=r.score>=3?['bad','🔴 Қауіпті. Ашпаңыз!']:r.score>0?['warn','🟡 Күмәнді. Абай болыңыз.']:r.isOfficial?['ok','🟢 Белгілі ресми домен']:['ok','⚪ Айқын қауіп белгісі табылмады'];
+  box.className=level[0];el('b',level[1]).className='big';
+  const percent=Math.min(100,r.score*20);
+  el('p','Қауіп белгілерінің деңгейі: '+percent+'%');
+  const meter=el('div','');meter.className='meter';el('i','',meter).style.width=percent+'%';
+  el('p','Домен: '+r.host);
+  if(r.found.length){el('b','Неге?');const ul=el('ul','');r.found.forEach(f=>el('li',f,ul))}
+  else el('p',r.isOfficial?'Домен ресми тізімде бар және мекенжайда күмәнді белгі жоқ.':'Мекенжайда күмәнді белгі жоқ, бірақ бұл сайт қауіпсіз дегенді білдірмейді. Ұйымның ресми екенін өзіңіз тексеріңіз.');
+  el('p','Бағалау тек мекенжай бойынша жасалады, сайттың ішін тексермейді.').className='src';
+}
+linkInput.addEventListener('input',()=>{box.textContent='';box.className=''});
+linkInput.addEventListener('keydown',e=>{if(e.key==='Enter')check()});
+document.getElementById('checkBtn').addEventListener('click',()=>{check();box.scrollIntoView({block:'nearest'})});
+
+// Тест
+const quiz=[
+ ['Банктен «картаңыз бұғатталды, сілтемеге өтіңіз» деген SMS келді. Не істейсіз?',['Сілтемеге өтіп тексеремін','Банкке ресми нөмірі арқылы өзім хабарласамын','Карта деректерімді жауап етіп жіберемін'],1,'Ресми арнаны өзіңіз табыңыз.'],
+ ['SMS арқылы келген растау кодын кімге айтуға болады?',['Банк қызметкеріне','Танысыма','Ешкімге'],2,'Растау кодын ешкім сұрамауы керек.'],
+ ['Қайсысы алаяқтық белгісіне жатады?',['Асықтыру және қорқыту','Ресми байланыс деректерінің болуы','Тауарды қайтару шартының болуы'],0,'Қысым жасау — ойлануға уақыт бермеу тәсілі.'],
+ ['Қайсысы Kaspi-дің ресми домені?',['kaspi-bonus.xyz','kaspi.kz','kaspi.kz.verify-login.top'],1,'Доменнің соңғы бөлігіне қараңыз.'],
+ ['«Күніне 100 000 теңге, алдымен жарна төлеңіз». Бұл не?',['Тиімді жұмыс','Жалған ұсыныс болуы мүмкін','Банк қызметі'],1,'Жұмысқа алу үшін ақша сұрау — қауіп белгісі.']];
+const qb=document.getElementById('quizBox');let qi=0,score=0;
+function make(tag,text,cls){const n=document.createElement(tag);n.textContent=text;if(cls)n.className=cls;qb.appendChild(n);return n}
+function show(){
+  qb.textContent='';
+  if(qi===quiz.length){
+    make('h3','Нәтиже: '+score+' / '+quiz.length);
+    make('p',score===5?'Өте жақсы! Сіз негізгі белгілерді танисыз.':score>=3?'Жақсы. Кеңестер бөлімін тағы бір қарап шығыңыз.':'Кеңестер мен мысалдарды қайта оқып шығыңыз.');
+    make('button','Қайта бастау','btn').onclick=()=>{qi=0;score=0;show()};return;
+  }
+  const [question,options,answer,why]=quiz[qi];
+  make('span',(qi+1)+' / '+quiz.length,'pill');const progress=make('div','','meter');const fill=make('i','', '');fill.style.width=((qi+1)/quiz.length*100)+'%';make('h3',question);
+  const buttons=options.map(o=>make('button',o,'opt'));
+  buttons.forEach((b,i)=>b.onclick=()=>{
+    buttons.forEach(x=>x.disabled=true);buttons[answer].classList.add('right');
+    if(i===answer)score++;else b.classList.add('wrong');
+    make('p',(i===answer?'Дұрыс! ':'Қате. ')+why).style.marginTop='14px';
+    make('button',qi===quiz.length-1?'Нәтижені көру':'Келесі сұрақ','btn').onclick=()=>{qi++;show()};
+  });
+}
+show();
+</script>
+</body></html>
